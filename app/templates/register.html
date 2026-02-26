@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %} Regeistration {% endblock %}
+
+{% block content %}
+
+<div class="login-box">
+    <h2>login</h2>
+    <form action="{{ url_for('auth.Register') }}" method="POST">
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" name="name" placeholder="Full Name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp</label>
+             <input type="email" name="email" placeholder="Email" required>
+        </div>
+        <div class="form-group">
+
+            <label for="password">password</label>
+            <input type="password" name="password" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn">Register</button>
+    </form>
+</div>
+    
+</form> 
+{% endblock %}
+
